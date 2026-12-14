@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mahshooq A K | IT Support Engineer, Systems & Security</title>
+<meta name="description" content="IT Support Engineer and System Administrator in Doha, Qatar. ISO 27001 Lead Auditor, CompTIA Security+. VMware HA, Sophos, FortiGate, Veeam, Microsoft 365, Intune, and self-built IT portals.">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<meta property="og:title" content="Mahshooq A K | IT Support Engineer, Systems & Security">
+<meta property="og:description" content="ISO 27001 Lead Auditor and Security+ certified. VMware HA, Sophos, FortiGate, Veeam, Microsoft 365, Intune, and self-built IT portals. Doha, Qatar.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#04070c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme:light)').matches?'light':'dark');document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='dark'}</script>
+<style>
+:root{--g1:#22e4ff;--g2:#7c5cff;--nav:rgba(4,7,12,.7);--glass:rgba(10,20,32,.7);--board:rgba(8,16,26,.8);--on:#001318;--mesh:34,228,255;--shadow:rgba(0,0,0,.5);color-scheme:dark}
+:root[data-theme="light"]{--g1:#0891b2;--g2:#5b3df5;--bg:#f4f9fb;--bg2:#e8f2f6;--panel:#ffffff;--line:rgba(8,90,120,.16);--cyan:#0784a3;--text:#0b1b24;--mute:#4a6572;--ok:#0a9d5c;--nav:rgba(244,249,251,.8);--glass:rgba(255,255,255,.75);--board:rgba(255,255,255,.85);--on:#ffffff;--mesh:7,132,163;--shadow:rgba(8,60,90,.18);color-scheme:light}
+:root{--bg:#04070c;--bg2:#08101a;--panel:#0a1420;--line:rgba(120,230,255,.14);--cyan:#22e4ff;--text:#e8f4f8;--mute:#8aa3ad;--ok:#2cff9a;--mono:'JetBrains Mono',ui-monospace,monospace;--sans:'Space Grotesk',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--cyan)}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em}
+h2{font-size:clamp(32px,5vw,56px);margin:14px 0 18px;font-weight:600}
+.lead{color:var(--mute);max-width:660px;font-size:18px}
+section{padding:110px 0;position:relative}
+.alt{background:var(--bg2)}
+.hl{color:var(--cyan);text-shadow:0 0 40px rgba(34,228,255,.35)}
+[data-theme="light"] .hl{text-shadow:none}
+[data-theme="light"] #hero::before{opacity:.5}
+.tt{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--glass);color:var(--cyan);cursor:pointer;font-size:17px;line-height:1;display:grid;place-items:center;transition:.25s}
+.tt:hover{border-color:var(--cyan)}
+.navr{display:flex;align-items:center;gap:12px}
+.burger{display:none;width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--glass);color:var(--cyan);cursor:pointer;font-size:20px}
+.links a.act{color:var(--cyan)}
+.logo i{font-weight:700;letter-spacing:.02em;background:linear-gradient(145deg,rgba(34,228,255,.18),transparent)}
+.me{display:flex;align-items:center;gap:20px;margin-bottom:28px}
+.me .pic{width:132px;height:132px;border-radius:50%;padding:4px;background:linear-gradient(145deg,var(--cyan),transparent 70%);box-shadow:0 0 40px rgba(34,228,255,.25);flex:none}
+.me .pic img,.me .pic .ini{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 20%;display:block;background:var(--panel)}
+.me .pic .ini{display:grid;place-items:center;font:700 34px var(--mono);color:var(--cyan)}
+.me b{display:block;font-size:22px}
+.me span{font-family:var(--mono);font-size:12px;letter-spacing:.1em;color:var(--cyan)}
+.form{display:grid;gap:12px;max-width:560px;margin:44px auto 0;text-align:left}
+.form input,.form textarea{width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--text);font:inherit}
+.form input:focus,.form textarea:focus{outline:none;border-color:var(--cyan)}
+.form textarea{min-height:120px;resize:vertical}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:600;font-size:15px;border:1px solid var(--cyan);transition:.25s;font-family:var(--sans);cursor:pointer;background:none;color:var(--cyan)}
+.btn.solid{background:var(--cyan);color:var(--on)}
+.btn.solid:hover{box-shadow:0 0 36px rgba(34,228,255,.55);transform:translateY(-2px)}
+.btn:not(.solid):hover{background:rgba(34,228,255,.1)}
+nav{position:fixed;inset:0 0 auto 0;z-index:50;backdrop-filter:blur(14px);background:var(--nav);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.02em}
+.logo .mark{width:46px;height:46px;flex:none;filter:drop-shadow(0 0 8px rgba(124,92,255,.4))}
+.logo i{width:34px;height:34px;border:1px solid var(--cyan);border-radius:8px;display:grid;place-items:center;font-style:normal;font-family:var(--mono);font-size:13px;color:var(--cyan);box-shadow:0 0 18px rgba(34,228,255,.3)}
+.logo small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.15em;color:var(--mute);font-weight:400}
+.links{display:flex;gap:28px;font-size:14px;color:var(--mute)}
+.links a:hover{color:var(--cyan)}
+.nav-cta{padding:9px 20px;font-size:13px}
+#hero{min-height:100vh;display:flex;align-items:center;padding:120px 0 80px;overflow:hidden}
+#net{position:absolute;inset:0;width:100%;height:100%}
+#hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 75% 40%,rgba(0,184,217,.18),transparent 60%);pointer-events:none}
+#hero::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 65%,var(--bg));pointer-events:none}
+.hero-in{position:relative;z-index:2;display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+.status{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);background:var(--glass);padding:8px 16px;border-radius:999px;font-family:var(--mono);font-size:12px;color:var(--mute);margin-bottom:30px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 12px var(--ok);animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.35}}
+h1{font-size:clamp(40px,6vw,84px);font-weight:700}
+h1 .line{display:block;overflow:hidden}
+h1 .line span{display:inline-block;transform:translateY(110%);animation:rise 1s cubic-bezier(.2,.8,.2,1) forwards}
+h1 .line:nth-child(2) span{animation-delay:.15s}h1 .line:nth-child(3) span{animation-delay:.3s}
+@keyframes rise{to{transform:none}}
+@keyframes fade{to{opacity:1}}
+.hero-sub{margin:28px 0 36px;font-size:19px;color:var(--mute);max-width:600px;opacity:0;animation:fade 1s .7s forwards}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;opacity:0;animation:fade 1s .9s forwards}
+.chips{display:flex;gap:10px 22px;margin-top:44px;font-family:var(--mono);font-size:13px;color:var(--mute);flex-wrap:wrap;opacity:0;animation:fade 1s 1.1s forwards}
+.chips b{color:var(--cyan);margin-right:6px}
+.board{background:var(--board);border:1px solid var(--line);border-radius:18px;backdrop-filter:blur(10px);padding:22px;box-shadow:0 30px 80px var(--shadow);opacity:0;animation:fade 1s 1.2s forwards}
+.board h5{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--mute);font-weight:400;margin-bottom:12px;display:flex;justify-content:space-between}
+.row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-top:1px solid var(--line);font-size:14px}
+.row small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--mute)}
+.pill{font-family:var(--mono);font-size:11px;color:var(--ok);display:flex;align-items:center;gap:7px}
+.pill::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--ok);box-shadow:0 0 8px var(--ok)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.stat{background:var(--panel);padding:32px 26px}
+.stat b{display:block;font-size:clamp(32px,4vw,52px);color:var(--cyan);font-weight:600;letter-spacing:-.03em}
+.stat span{font-family:var(--mono);font-size:12px;color:var(--mute);letter-spacing:.1em;text-transform:uppercase}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;margin-top:48px}
+.about p{color:var(--mute);margin-bottom:18px}
+.focus{display:grid;gap:14px}
+.focus div{border:1px solid var(--line);border-radius:14px;padding:20px 22px;background:var(--panel)}
+.focus b{display:block;color:var(--cyan);font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px}
+.focus span{color:var(--mute);font-size:15px}
+.mapgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;margin-top:44px}
+#cmap{width:100%;height:auto;max-height:560px}
+#cmap .spoke{stroke:rgba(34,228,255,.22);stroke-width:1;stroke-dasharray:4 5;animation:dash 14s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-180}}
+#cmap .node{cursor:pointer;outline:none}
+#cmap .node circle{fill:var(--panel);stroke:rgba(34,228,255,.4);stroke-width:1.2;transition:.25s}
+#cmap .node text{fill:var(--text);font:500 12px var(--sans);text-anchor:middle;pointer-events:none}
+#cmap .node:hover circle,#cmap .node:focus circle,#cmap .node.on circle{stroke:var(--cyan);fill:rgba(34,228,255,.14);filter:drop-shadow(0 0 12px rgba(34,228,255,.6))}
+#cmap .core circle{fill:rgba(34,228,255,.1);stroke:var(--cyan);stroke-width:1.5}
+#cmap .core text{fill:var(--cyan);font:600 13px var(--mono);text-anchor:middle}
+.detail{background:linear-gradient(160deg,var(--panel),var(--bg2));border:1px solid var(--line);border-radius:18px;padding:32px;min-height:310px}
+.detail h3{font-size:28px;margin:12px 0}
+.detail p{color:var(--mute)}
+.detail ul{list-style:none;margin-top:18px;display:grid;gap:9px;font-size:15px}
+.detail li::before{content:"▸ ";color:var(--cyan)}
+.eco{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:48px}
+.eco div{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--panel);transition:.25s}
+.eco div:hover{border-color:var(--cyan);transform:translateY(-3px)}
+.eco small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:var(--cyan)}
+.eco span{font-size:15px;font-weight:500}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:52px}
+.card{background:linear-gradient(160deg,var(--panel),var(--bg2));border:1px solid var(--line);border-radius:18px;padding:30px;position:relative;overflow:hidden;transition:.35s}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--mx,50%) var(--my,0%),rgba(34,228,255,.14),transparent 55%);opacity:0;transition:.35s;pointer-events:none}
+.card:hover{border-color:rgba(34,228,255,.5);transform:translateY(-5px)}
+.card:hover::before{opacity:1}
+.card .n{font-family:var(--mono);color:var(--cyan);font-size:12px;letter-spacing:.14em}
+.card h3{font-size:22px;margin:14px 0 10px;font-weight:600}
+.card p{color:var(--mute);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+.tags span{font-family:var(--mono);font-size:11px;padding:4px 9px;border-radius:6px;background:rgba(34,228,255,.08);color:var(--cyan)}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-top:36px}
+.filters button{font-family:var(--mono);font-size:12px;letter-spacing:.08em;padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--mute);cursor:pointer;transition:.25s}
+.filters button:hover,.filters button.on{color:var(--on);background:var(--cyan);border-color:var(--cyan)}
+.pgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:28px}
+.proj{background:linear-gradient(160deg,var(--panel),var(--bg2));border:1px solid var(--line);border-radius:18px;padding:30px;display:flex;flex-direction:column;transition:.35s}
+.proj:hover{border-color:rgba(34,228,255,.5);transform:translateY(-4px)}
+.proj.hide{display:none}
+.proj .top{display:flex;justify-content:space-between;font-family:var(--mono);font-size:12px;color:var(--cyan);letter-spacing:.12em}
+.proj .top em{font-style:normal;color:var(--mute)}
+.proj h3{font-size:24px;margin:14px 0 10px;font-weight:600}
+.proj p{color:var(--mute);font-size:15px}
+.proj .out{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);font-size:14px}
+.proj .tags{margin-bottom:20px}
+.proj .out b{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--cyan);display:block;margin-bottom:2px}
+.tl{position:relative;margin-top:44px;padding-left:34px;border-left:1px solid var(--line)}
+.tl>div{position:relative;padding-bottom:36px;transition:opacity .6s}
+.tl>div::before{content:"";position:absolute;left:-39px;top:8px;width:9px;height:9px;border-radius:50%;background:var(--cyan);box-shadow:0 0 14px var(--cyan)}
+.tl b{font-family:var(--mono);color:var(--cyan);font-size:13px}
+.tl h4{font-size:22px;margin:4px 0;font-weight:600}
+.tl p{color:var(--mute)}
+.tl.playing>div{opacity:.25}.tl.playing>div.on{opacity:1}
+.tl.playing>div.on::before{box-shadow:0 0 0 6px rgba(34,228,255,.18),0 0 20px var(--cyan)}
+.term{--cyan:#22e4ff;--mute:#8aa3ad;--ok:#2cff9a;--text:#e8f4f8;--panel:#0a1420;--line:rgba(120,230,255,.14);background:#02050a;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6);margin-top:40px}
+.term-bar{display:flex;gap:8px;padding:14px 18px;background:var(--panel);border-bottom:1px solid var(--line);align-items:center}
+.term-bar i{width:11px;height:11px;border-radius:50%;background:#1c2b38}
+.term-bar span{margin-left:12px;font-family:var(--mono);font-size:12px;color:var(--mute)}
+.term-body{padding:24px;font-family:var(--mono);font-size:14px;min-height:310px;line-height:1.9}
+.term-body .ok{color:var(--ok)}.term-body .c{color:var(--cyan)}.term-body .m{color:var(--mute)}
+.cursor{display:inline-block;width:9px;height:17px;background:var(--cyan);vertical-align:middle;animation:pulse 1s infinite}
+.strip{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+.strip span{font-family:var(--mono);font-size:13px;padding:8px 15px;border:1px solid var(--line);border-radius:8px;color:var(--mute);background:var(--glass)}
+#contact{text-align:center;background:radial-gradient(ellipse at 50% 100%,rgba(34,228,255,.14),transparent 60%)}
+#contact h2{font-size:clamp(38px,6.5vw,88px);max-width:900px;margin:18px auto}
+.mail{font-family:var(--mono);font-size:clamp(16px,2.4vw,26px);color:var(--cyan);display:inline-block;margin:18px 0 36px;border-bottom:1px solid var(--cyan)}
+footer{padding:32px 0;border-top:1px solid var(--line);text-align:center;font-family:var(--mono);font-size:12px;color:var(--mute)}
+.rv{opacity:0;transform:translateY(36px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(max-width:1000px){.hero-in,.mapgrid,.about{grid-template-columns:1fr}.eco{grid-template-columns:repeat(2,1fr)}.links{display:none}.burger{display:block}.links.open{display:flex;position:fixed;top:68px;left:0;right:0;flex-direction:column;gap:18px;padding:22px 28px;background:var(--bg);border-bottom:1px solid var(--line)}}
+@media(max-width:760px){.grid3,.pgrid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}section{padding:76px 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}h1 .line span,.hero-sub,.cta-row,.chips,.board{transform:none;opacity:1}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="lg" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:var(--g1)"/><stop offset="1" style="stop-color:var(--g2)"/></linearGradient></defs></svg>
+<nav><div class="wrap">
+  <a href="#hero" class="logo"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28.5" fill="none" stroke="url(#lg)" stroke-width="2.6"/><path d="M16 43V23l8 11 8-11v20M33 43l9.5-20L52 43M36.8 37h11.4" fill="none" stroke="url(#lg)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Mahshooq A K<small>IT SUPPORT · SYSTEMS · SECURITY</small></span></a>
+  <div class="links" id="lk"><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#projects">Projects</a><a href="#career">Career</a><a href="#credentials">Credentials</a></div>
+  <div class="navr"><button class="burger" id="bg" aria-label="Open menu" aria-expanded="false">☰</button><button class="tt" id="tt" aria-label="Switch to light mode" title="Toggle light / dark"></button><a href="#contact" class="btn nav-cta">Get in touch</a></div>
+</div></nav>
+
+<header id="hero">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div>
+      <div class="status"><span class="dot"></span>Doha, Qatar · Open to opportunities</div>
+      <h1><span class="line"><span>Secure, redundant</span></span><span class="line"><span class="hl">IT that keeps</span></span><span class="line"><span>people working.</span></span></h1>
+      <p class="hero-sub">IT Support Engineer and System Administrator with 4+ years in enterprise environments. I run the servers, network, security and backups, and I build the internal tools a company would otherwise pay for.</p>
+      <div class="cta-row"><a href="#projects" class="btn solid">Explore projects →</a><a href="Mahshooq_AK_CV.pdf" class="btn" download>Download CV</a><a href="#contact" class="btn">Contact</a></div>
+      <div class="chips"><span><b>▸</b>Security</span><span><b>▸</b>VMware HA</span><span><b>▸</b>Microsoft 365</span><span><b>▸</b>Self-built portals</span></div>
+    </div>
+    <aside class="board" aria-label="Environment I run">
+      <h5><span>ENVIRONMENT I RUN</span><span>OVERVIEW</span></h5>
+      <div class="row"><div>VMware 2-node cluster<small>ACTIVE · REDUNDANT</small></div><span class="pill">HA</span></div>
+      <div class="row"><div>Active Directory<small>PRIMARY + SECONDARY</small></div><span class="pill">ONLINE</span></div>
+      <div class="row"><div>Sophos Intercept X<small>USER-GROUP POLICIES</small></div><span class="pill">ACTIVE</span></div>
+      <div class="row"><div>FortiGate firewall<small>VPN · VLAN · ACL</small></div><span class="pill">PROTECTED</span></div>
+      <div class="row"><div>Veeam + NAS/SAN<small>100% JOB SUCCESS</small></div><span class="pill">SUCCESS</span></div>
+      <div class="row"><div>Snipe-IT assets<small>INVENTORY</small></div><span class="pill">TRACKED</span></div>
+    </aside>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <div class="eyebrow rv">// Profile</div>
+    <h2 class="rv">From the user's desk to the <span class="hl">server room.</span></h2>
+    <div class="stats rv" style="margin-top:40px">
+      <div class="stat"><b data-n="4" data-s="+">0</b><span>Years in IT</span></div>
+      <div class="stat"><b data-n="70" data-s="%">0</b><span>Fewer malware incidents</span></div>
+      <div class="stat"><b data-n="100" data-s="%">0</b><span>Veeam job success</span></div>
+      <div class="stat"><b data-n="95" data-s="%">0</b><span>SLA compliance</span></div>
+    </div>
+    <div class="about">
+      <div class="rv">
+        <div class="me"><div class="pic"><img src="photo.jpg" alt="Mahshooq A K" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ini',textContent:'MA'}))"></div><div><b>Mahshooq A K</b><span>IT SUPPORT ENGINEER · DOHA</span></div></div>
+        <p>I started in customer support and moved through help desk, mail and server administration into full infrastructure and security work in Qatar. That path means I understand a problem from the user's screen all the way down to the switch port and the storage behind it.</p>
+        <p>At Bayanat Engineering I led the ISO/IEC 27001:2022 certification, built a new office's IT from scratch, and run VMware, Sophos, FortiGate, Veeam, Microsoft 365 and Intune day to day.</p>
+        <p>I also use AI to build practical internal tools, such as an employment management portal and BridgeSync, our own meeting room scheduler that replaces a paid product.</p>
+      </div>
+      <div class="focus rv">
+        <div><b>Secure first</b><span>ISO 27001 Lead Auditor, Security+, hardening, VAPT and cyber security fundamentals.</span></div>
+        <div><b>Redundant by design</b><span>Two-node VMware HA, primary and secondary AD, tested Veeam recovery.</span></div>
+        <div><b>Build, don't just buy</b><span>Snipe-IT, BridgeSync and an employment portal, built with AI assistance.</span></div>
+        <div><b>Excellent user support</b><span>Troubleshooting across network, hardware and software, with clear follow-up.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="expertise" class="alt">
+  <div class="wrap">
+    <div class="eyebrow rv">// Capability map</div>
+    <h2 class="rv">Infrastructure across the <span class="hl">full stack.</span></h2>
+    <p class="lead rv">Select a node to see what I run in that layer.</p>
+    <div class="mapgrid">
+      <svg id="cmap" viewBox="0 0 600 520" class="rv" role="img" aria-label="Capability map"></svg>
+      <div class="detail rv" id="detail" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section id="eco">
+  <div class="wrap">
+    <div class="eyebrow rv">// Technology ecosystem</div>
+    <h2 class="rv">What I work with.</h2>
+    <div class="eco rv" id="ecogrid"></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow rv">// Core areas</div>
+    <h2 class="rv">Six areas, one joined-up environment.</h2>
+    <div class="grid3">
+      <div class="card rv"><div class="n">01 · RESILIENCE</div><h3>Virtualization &amp; HA</h3><p>VMware ESXi with a 2-node active, redundant setup, plus Nutanix support and HP ProLiant servers.</p><div class="tags"><span>VMware</span><span>HA cluster</span><span>Nutanix</span></div></div>
+      <div class="card rv"><div class="n">02 · SECURITY</div><h3>Endpoint &amp; network security</h3><p>Sophos Intercept X with proper rules per user group, FortiGate firewalls, VPN, VLANs and ACLs.</p><div class="tags"><span>Sophos</span><span>FortiGate</span><span>IPsec VPN</span></div></div>
+      <div class="card rv"><div class="n">03 · RECOVERY</div><h3>Backup &amp; storage</h3><p>Veeam Backup &amp; Replication with retention, replication and tested recovery, on NAS and SAN storage.</p><div class="tags"><span>Veeam</span><span>NAS</span><span>SAN</span></div></div>
+      <div class="card rv"><div class="n">04 · IDENTITY</div><h3>AD, GPO &amp; Intune</h3><p>Primary and secondary Active Directory, Group Policy, Entra ID, Intune Conditional Access, MFA and SSO.</p><div class="tags"><span>Active Directory</span><span>GPO</span><span>Intune</span></div></div>
+      <div class="card rv"><div class="n">05 · WORKSPACE</div><h3>Voice, meeting rooms &amp; wireless</h3><p>Avaya IP phones, meeting room solutions, Huawei IdeaHub, Yeastar, and Aruba wireless control.</p><div class="tags"><span>Avaya</span><span>IdeaHub</span><span>Aruba</span></div></div>
+      <div class="card rv"><div class="n">06 · SUPPORT</div><h3>User support &amp; troubleshooting</h3><p>L1 to L3 support across network, hardware and a wide range of software, with ITIL incident and problem handling.</p><div class="tags"><span>ITIL</span><span>RCA</span><span>SLA</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="eyebrow rv">// Project portfolio</div>
+    <h2 class="rv">Build. Secure. <span class="hl">Operate.</span></h2>
+    <p class="lead rv">Selected work from Bayanat Engineering, Doha.</p>
+    <div class="filters rv" id="filters"></div>
+    <div class="pgrid" id="pgrid"></div>
+  </div>
+</section>
+
+<section class="alt" id="method">
+  <div class="wrap">
+    <div class="eyebrow rv">// Troubleshooting method</div>
+    <h2 class="rv">How I solve a ticket.</h2>
+    <p class="lead rv">Reproduce, isolate the layer, fix, then prevent.</p>
+    <div class="term rv"><div class="term-bar"><i></i><i></i><i></i><span>support@helpdesk ~ ticket</span></div><div class="term-body" id="tb"></div></div>
+    <button class="btn rv" id="replay" style="margin-top:22px">↻ Replay</button>
+  </div>
+</section>
+
+<section id="career">
+  <div class="wrap">
+    <div class="eyebrow rv">// Career story</div>
+    <h2 class="rv">From customer calls to <span class="hl">infrastructure and security.</span></h2>
+    <button class="btn" id="play" style="margin-top:10px">▶ Play career story</button>
+    <div class="tl">
+      <div class="rv"><b>JAN 2021</b><h4>Call Center Executive</h4><p>Goyalo Safaris, Kerala. Customer support and CRM accuracy, after completing a B.Tech in Computer Science in 2020.</p></div>
+      <div class="rv"><b>JUN 2022</b><h4>IT Support Specialist</h4><p>Smart House, Al Rayyan. Windows Server 2019 mail and accounts, Avaya IP phones, LAN/WAN troubleshooting.</p></div>
+      <div class="rv"><b>JAN 2024</b><h4>IT Help Desk Engineer</h4><p>Al Mathajira Trading. L1 to L3 support for 100+ systems at 95% SLA compliance, using SymphonyAI ITSM.</p></div>
+      <div class="rv"><b>JUN 2024 · NOW</b><h4>IT Support Engineer</h4><p>Bayanat Engineering, Doha. New office IT from scratch, ISO 27001 lead, VMware HA, Sophos, FortiGate, Veeam, Microsoft 365, Intune, and self-built portals.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="credentials" class="alt">
+  <div class="wrap">
+    <div class="eyebrow rv">// Credentials &amp; foundations</div>
+    <h2 class="rv">Certified and <span class="hl">audit-ready.</span></h2>
+    <div class="grid3">
+      <div class="card rv"><div class="n">CERT</div><h3>ISO/IEC 27001:2022 Lead Auditor</h3><p>Information Security Management System (ISMS), Intertek.</p></div>
+      <div class="card rv"><div class="n">CERT</div><h3>CompTIA Security+ (SY0-601)</h3><p>Security operations, threats and risk management.</p></div>
+      <div class="card rv"><div class="n">CERT</div><h3>ITIL Foundation</h3><p>Incident, problem and service management.</p></div>
+      <div class="card rv"><div class="n">CERT</div><h3>FortiGate Firewall Administration</h3><p>Firewall policy, VPN and secure connectivity.</p></div>
+      <div class="card rv"><div class="n">CERT</div><h3>Fundamentals of Technical Support</h3><p>Google technical support fundamentals.</p></div>
+      <div class="card rv"><div class="n">EDUCATION</div><h3>B.Tech, Computer Science &amp; Eng.</h3><p>MEA Engineering College, Kerala, 2016 to 2020.</p></div>
+    </div>
+    <div class="strip rv"><span>Security management</span><span>VAPT basics</span><span>Cyber security basics</span><span>English · Fluent</span><span>Arabic · Intermediate</span><span>Hindi · Fluent</span><span>Malayalam · Native</span><span>Valid Qatar ID with NOC</span><span>Qatar driving licence</span></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="eyebrow rv">// Contact</div>
+    <h2 class="rv">Need IT that is <span class="hl">secure and dependable?</span></h2>
+    <a class="mail rv" href="mailto:mahshooqplv24@gmail.com">mahshooqplv24@gmail.com</a><br>
+    <div class="rv" style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+      <a href="mailto:mahshooqplv24@gmail.com" class="btn solid">Send a message</a>
+      <a href="Mahshooq_AK_CV.pdf" class="btn" download>Download CV</a>
+      <a href="tel:+97433934527" class="btn">+974 3393 4527</a>
+      <a href="https://www.linkedin.com/in/mahshooqak" class="btn" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <form class="form rv" id="cf"><input name="n" placeholder="Your name" required aria-label="Your name"><input name="e" type="email" placeholder="Your email" required aria-label="Your email"><textarea name="m" placeholder="How can I help?" required aria-label="Message"></textarea><button class="btn solid" type="submit" style="justify-content:center">Send message →</button></form>
+  </div>
+</section>
+<footer><svg class="mark" viewBox="0 0 64 64" style="width:44px;height:44px;display:block;margin:0 auto 12px" aria-hidden="true"><circle cx="32" cy="32" r="28.5" fill="none" stroke="url(#lg)" stroke-width="2.6"/><path d="M16 43V23l8 11 8-11v20M33 43l9.5-20L52 43M36.8 37h11.4" fill="none" stroke="url(#lg)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>© 2026 Mahshooq A K · Doha, Qatar</footer>
+
+<script>
+const CAP=[
+ ['Security &amp; compliance','ISO/IEC 27001:2022, security management, VAPT and cyber security fundamentals.',['Led company ISO 27001 certification','Sophos Intercept X with rules per user group','FortiGate firewall, VPN, VLAN, ACL']],
+ ['Virtualization &amp; HA','Two-node active, redundant VMware environment.',['VMware ESXi cluster, 2 nodes','HP ProLiant servers, Nutanix support','Windows Server and Linux guests']],
+ ['Backup &amp; storage','Verified recovery for critical systems.',['Veeam Backup &amp; Replication, Veeam ONE','NAS and SAN storage','100% backup job success']],
+ ['Identity &amp; cloud','Directory, device and cloud identity management.',['Active Directory primary and secondary','Group Policy, Intune, Conditional Access','Microsoft 365, Entra ID, MFA, SSO']],
+ ['Network &amp; wireless','Switching, wireless control and secure connectivity.',['Cisco Catalyst, HP Aruba switches','Aruba wireless control and APs','Site-to-site IPsec VPN, VLANs']],
+ ['Workspace &amp; support','Voice, meeting rooms and everyday user support.',['Avaya IP phones, Yeastar','Huawei IdeaHub meeting rooms','Network, hardware and software troubleshooting']]
+];
+const ECO=[['COMPUTE','VMware ESXi (2-node)'],['COMPUTE','Windows Server / Linux'],['IDENTITY','Active Directory + GPO'],['IDENTITY','Microsoft Entra ID'],['ENDPOINT','Intune MDM'],['ENDPOINT','Sophos Intercept X'],['NETWORK','FortiGate'],['NETWORK','Aruba wireless'],['NETWORK','Cisco / HP Aruba switching'],['PROTECTION','Veeam Backup'],['STORAGE','NAS and SAN'],['CLOUD','Microsoft 365 / Azure'],['VOICE','Avaya IP phones'],['ROOMS','Huawei IdeaHub'],['ASSETS','Snipe-IT'],['BUILT','BridgeSync · HR portal']];
+const PROJ=[
+ ['Office IT from scratch','infra network','Infrastructure','End-to-end IT for a new Bayanat office. Designed and coordinated structured cabling, and coordinated and supported configuration of switches, firewall, VMware, SAN, CCTV and access control.',['Cabling','Switching','FortiGate','VMware','SAN','CCTV'],'From scratch to fully operational.'],
+ ['ISO/IEC 27001:2022 certification','security','Security','Led the company certification: implemented security controls, kept ISMS documentation and audit evidence, and coordinated corrective actions.',['ISMS','Audit evidence','Controls'],'Certification process led end to end.'],
+ ['Sophos endpoint security','security','Security','Sophos Intercept X Advanced on 50 devices, with separate policies for managers, department users, senior engineers and IT. Alerts reviewed daily and linked to ISO 27001 controls.',['Sophos','50 devices','4 user groups','Intune MDM'],'Malware incidents down 70%, measured by alert count.','sophos-endpoint.html'],
+ ['VMware 2-node HA cluster','infra','Infrastructure','Two-node VMware environment running active and redundant, so services stay available when a host fails or is under maintenance.',['VMware ESXi','HA','HP ProLiant'],'Redundant platform for business services.'],
+ ['FortiGate firewall &amp; VPN','security network','Security','Firewall administration, site-to-site IPsec VPN, VLAN segmentation and access control lists across Cisco and Aruba switching.',['FortiGate','IPsec','VLAN','ACL'],'Segmented, secure connectivity.'],
+ ['Veeam backup with NAS &amp; SAN','infra','Infrastructure','Backup policies with retention, replication and recovery testing for critical systems, stored on NAS and SAN storage.',['Veeam B&amp;R','Veeam ONE','NAS','SAN'],'100% backup job success.'],
+ ['Active Directory &amp; Group Policy','infra','Identity','Primary and secondary Active Directory with DNS, DHCP and Group Policy for consistent, controlled user and device settings.',['AD','GPO','DNS','DHCP'],'Redundant, policy-driven identity.'],
+ ['Intune &amp; Conditional Access','cloud security','Cloud','Intune device management with Conditional Access and Entra ID to secure user and device access, alongside Microsoft 365 administration.',['Intune','Entra ID','MFA','M365'],'Controlled access to company data.'],
+ ['Employment management portal','solutions','Solution','In-house employee records portal for Office Admin and about 100 staff. Expiry dates are easy to see, it is reachable from anywhere, and it is secured with Cloudflare, MFA and Microsoft 365 sign-in.',['AI-assisted','Linux','Cloudflare','MFA','M365'],'Organised records and expiry tracking, built in-house.','employee-portal.html'],
+ ['BridgeSync meeting room scheduler','solutions','Solution','Our own scheduler for 2 meeting rooms, bookable from Outlook, a dashboard, phone and door panel. Replaced the paid Yeastar version and adds video playback, event display and birthday wishes.',['AI-assisted','Android app','Dashboard','Linux'],'Live. Replaced a 1,500 QAR paid product.','bridgesync.html'],
+ ['Snipe-IT asset management','solutions infra','Solution','Proper IT asset management using Snipe-IT, for a clear inventory of hardware, owners and status.',['Snipe-IT','Inventory'],'One source of truth for assets.'],
+ ['Voice, meeting rooms &amp; wireless','network','Networking','Avaya IP phones, meeting room solutions with Huawei IdeaHub and Yeastar, and Aruba wireless control with Virtual Controller access points.',['Avaya','IdeaHub','Yeastar','Aruba'],'Reliable communication and Wi-Fi.']
+];
+const FILT=[['all','All'],['security','Security'],['infra','Infrastructure'],['network','Networking'],['cloud','Cloud'],['solutions','Solutions']];
+
+document.getElementById('ecogrid').innerHTML=ECO.map(e=>`<div><small>${e[0]}</small><span>${e[1]}</span></div>`).join('');
+document.getElementById('pgrid').innerHTML=PROJ.map((p,i)=>`<article class="proj rv" data-cat="${p[1]}"><div class="top"><span>${String(i+1).padStart(2,'0')}</span><em>${p[2].toUpperCase()}</em></div><h3>${p[0]}</h3><p>${p[3]}</p><div class="tags">${p[4].map(t=>`<span>${t}</span>`).join('')}</div><div class="out"><b>OUTCOME</b>${p[5]}</div>${p[6]?`<a class="btn" style="margin-top:18px;align-self:flex-start;padding:10px 20px;font-size:13px" href="${p[6]}">View case study →</a>`:''}</article>`).join('');
+const fb=document.getElementById('filters');
+fb.innerHTML=FILT.map((f,i)=>`<button data-f="${f[0]}" class="${i?'':'on'}">${f[1]}</button>`).join('');
+fb.onclick=e=>{const b=e.target.closest('button');if(!b)return;
+  fb.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelectorAll('.proj').forEach(c=>c.classList.toggle('hide',b.dataset.f!=='all'&&!c.dataset.cat.split(' ').includes(b.dataset.f)))};
+
+(()=>{
+  const svg=document.getElementById('cmap'),det=document.getElementById('detail'),cx=300,cy=260,R=190;let h='';
+  CAP.forEach((d,i)=>{const a=-Math.PI/2+i*Math.PI/3;d.x=cx+R*Math.cos(a);d.y=cy+R*Math.sin(a);h+=`<line class="spoke" x1="${cx}" y1="${cy}" x2="${d.x}" y2="${d.y}"/>`});
+  h+=`<g class="core"><circle cx="${cx}" cy="${cy}" r="58"/><text x="${cx}" y="${cy+4}">IT OPS</text></g>`;
+  CAP.forEach((d,i)=>{const w=d[0].replace('&amp;','&').split(' ');
+    h+=`<g class="node" data-i="${i}" tabindex="0" role="button" aria-label="${w.join(' ')}"><circle cx="${d.x}" cy="${d.y}" r="46"/><text x="${d.x}" y="${d.y-2}">${w[0]}</text><text x="${d.x}" y="${d.y+13}">${w.slice(1).join(' ')}</text></g>`});
+  svg.innerHTML=h;
+  function show(i){svg.querySelectorAll('.node').forEach((n,k)=>n.classList.toggle('on',k==i));const d=CAP[i];
+    det.innerHTML=`<div class="eyebrow">0${i+1} / 06</div><h3>${d[0]}</h3><p>${d[1]}</p><ul>${d[2].map(t=>'<li>'+t+'</li>').join('')}</ul>`}
+  svg.querySelectorAll('.node').forEach(n=>{const i=+n.dataset.i;
+    n.addEventListener('click',()=>show(i));n.addEventListener('mouseenter',()=>show(i));
+    n.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show(i)}})});
+  show(0);
+})();
+
+(()=>{
+  const c=document.getElementById('net'),x=c.getContext('2d'),reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  let w,h,pts=[],m={x:-999,y:-999};
+  function size(){w=c.width=c.offsetWidth;h=c.height=c.offsetHeight;const n=Math.min(90,Math.floor(w*h/16000));
+    pts=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35}))}
+  size();addEventListener('resize',size);
+  addEventListener('mousemove',e=>{const r=c.getBoundingClientRect();m.x=e.clientX-r.left;m.y=e.clientY-r.top});
+  (function draw(){
+    x.clearRect(0,0,w,h);const M=getComputedStyle(document.documentElement).getPropertyValue('--mesh').trim()||'34,228,255';
+    for(const p of pts){if(!reduce){p.x+=p.vx;p.y+=p.vy}if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1}
+    for(let i=0;i<pts.length;i++){const a=pts[i];
+      for(let j=i+1;j<pts.length;j++){const b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);
+        if(d<150){x.strokeStyle=`rgba(${M},${.22*(1-d/150)})`;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}}
+      const dm=Math.hypot(a.x-m.x,a.y-m.y);
+      if(dm<190){x.strokeStyle=`rgba(${M},${.5*(1-dm/190)})`;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(m.x,m.y);x.stroke()}
+      x.fillStyle=`rgba(${M},.85)`;x.beginPath();x.arc(a.x,a.y,1.8,0,7);x.fill()}
+    if(!reduce)requestAnimationFrame(draw)})();
+})();
+
+(()=>{const b=document.getElementById('tt'),r=document.documentElement;
+  function paint(){const l=r.dataset.theme==='light';b.textContent=l?'☾':'☀';b.setAttribute('aria-label',l?'Switch to dark mode':'Switch to light mode')}
+  b.onclick=()=>{const n=r.dataset.theme==='light'?'dark':'light';r.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}paint()};
+  paint()})();
+(()=>{const bg=document.getElementById('bg'),lk=document.getElementById('lk');
+  bg.onclick=()=>{const o=lk.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.textContent=o?'✕':'☰'};
+  lk.querySelectorAll('a').forEach(a=>a.onclick=()=>{lk.classList.remove('open');bg.textContent='☰'});
+  const ids=[...lk.querySelectorAll('a')];
+  new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)ids.forEach(a=>a.classList.toggle('act',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'})
+   .observe&&ids.forEach(a=>{const t=document.querySelector(a.getAttribute('href'));if(t)new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)ids.forEach(x=>x.classList.toggle('act',x===a))}),{rootMargin:'-45% 0px -50% 0px'}).observe(t)});
+  document.getElementById('cf').onsubmit=e=>{e.preventDefault();const f=e.target;
+    location.href='mailto:mahshooqplv24@gmail.com?subject='+encodeURIComponent('Portfolio enquiry from '+f.n.value)+'&body='+encodeURIComponent(f.m.value+'\n\n'+f.n.value+' ('+f.e.value+')')}})();
+function count(el){const t=+el.dataset.n,s=el.dataset.s||'',t0=performance.now();
+  (function f(n){const p=Math.min(1,(n-t0)/1600);el.textContent=Math.round(t*(1-Math.pow(1-p,3))).toLocaleString()+s;if(p<1)requestAnimationFrame(f)})(t0)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);
+  e.target.querySelectorAll('[data-n]').forEach(count)}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.querySelectorAll('.card,.proj').forEach(c=>c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
+
+(()=>{const tl=document.querySelector('.tl'),it=[...tl.children];let t=[];
+  document.getElementById('play').onclick=()=>{t.forEach(clearTimeout);t=[];tl.classList.add('playing');it.forEach(i=>i.classList.remove('on'));
+    it.forEach((n,k)=>t.push(setTimeout(()=>{it.forEach(i=>i.classList.remove('on'));n.classList.add('on');n.scrollIntoView({block:'center',behavior:'smooth'})},k*1800)));
+    t.push(setTimeout(()=>{tl.classList.remove('playing');it.forEach(i=>i.classList.remove('on'))},it.length*1800+1500))}})();
+
+const lines=[
+ '<span class="c">$</span> ticket open --user "accounts-team"',
+ '<span class="m">  issue: cannot reach shared drive</span>',
+ '<span class="c">$</span> reproduce --steps',
+ '  <span class="ok">✓</span> issue confirmed on 3 of 12 devices',
+ '<span class="c">$</span> isolate --layer network,dns,auth,storage',
+ '  <span class="ok">✓</span> network ok  <span class="ok">✓</span> auth ok  <span style="color:#ffb454">!</span> dns stale record',
+ '<span class="c">$</span> fix --flush-dns --update-record',
+ '  <span class="ok">✓</span> record corrected, access restored',
+ '<span class="c">$</span> prevent --add-monitor --write-kb',
+ '  <span class="ok">✓</span> alert added · knowledge-base article published',
+ '<span class="ok">Ticket resolved.</span> <span class="cursor"></span>'];
+const tb=document.getElementById('tb');let tm=[];
+function run(){tm.forEach(clearTimeout);tm=[];tb.innerHTML='';const r=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  lines.forEach((l,i)=>tm.push(setTimeout(()=>{const d=document.createElement('div');d.innerHTML=l;tb.appendChild(d)},r?0:i*650)))}
+document.getElementById('replay').onclick=run;
+new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){run();o.disconnect()}},{threshold:.4}).observe(document.querySelector('.term'));
+</script>
+</body>
+</html>
